@@ -6,10 +6,10 @@ public class EjerciciosParaIniciar {
         String nombre = "Ivan Eddy";
         System.out.println("Mi Nombre es:" + nombre);
         // 2. Crea una variable de tipo int y asígnale tu edad.
-        int edad = 33;
+        int edad = 29;
         System.out.println("Tengo " + edad + " Años");
         // 3. Crea una variable double con tu altura en metros.
-        double altura = 1.72;
+        double altura = 1.73;
         System.out.println("Mido " + altura + "metros");
         // 4. Declara una variable de tipo boolean que indique si te gusta programar.
         boolean MeGustaProgramar = true;
