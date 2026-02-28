@@ -14,7 +14,7 @@ public class HelloWorld {//esta es la clase publica hola mundo
         System.out.println("0.Hola Mundo en Java!");//hola mundo
         System.out.println("1.Hola Ivan");//mi nombre
         System.out.println("2.hola \nmundo");//hola mundo en dos lineas con un solo println
-        System.out.println("5. tengo 28 años, mi color favorito es el verde y vivo en la ciudad de La Paz");//imprime mi edad
+        System.out.println("5. tengo 28 años, mi color favorito es el naranja y vivo en la ciudad de La Paz");//imprime mi edad
         System.out.println("6.");
         System.out.println("7.El");
         System.out.println("7. que");
